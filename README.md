@@ -15,7 +15,7 @@ Immediate Joiner (0 days notice) • `+91 8921162898` • `abhinavsujil1231@gmai
 
 ### Featured Projects & Production Work
 - **[H2O OMS (Akshaya E-Centre)](https://github.com/abhinavsujil/akshayacrm-desktop-exe)** — Full-stack operations & cash reconciliation platform (`Next.js`, `React`, `TypeScript`, `Node.js/Express`, `PostgreSQL/Supabase`, `SSE`, `Python`) featuring sub-450ms token issuance, real-time multi-counter queue sync, 45-second automated daily cash reconciliation, and an OCR `auto_logger`.
-- **Criminal Detection Software (AiROBOSOFT)** — Real-time computer vision & automated alerting pipeline built in `Python` and `OpenCV` using multithreading to eliminate frame drops.
+- **Criminal Detection Software (AiROBOSOFT)** — [realtime-criminal-detection](https://github.com/abhinavsujil/realtime-criminal-detection): Real-time computer vision & automated alerting pipeline built in `Python` and `OpenCV` using multithreading to eliminate frame drops.
 - **Hotel Key Management System (NFC Keys)** — Room access control and key lifecycle management system using NFC keys.
 - **AI & Workflow Automation (CyborgMindset.ai)** — Production pipelines connecting SaaS platforms, `OpenAI/Claude` APIs, `n8n`, and webhooks, reducing manual data entry by **98%**.
 - **Signal Processing & Classification (DRDO – STARC)** — `Python` optimization routines reducing runtime memory overhead by **25%** and improving classification accuracy from **75% to 92%**.
